@@ -21,7 +21,7 @@
 
 1. **GitHub 仓库 `charlestian/finance-glossary`**（默认分支 `main`）——
    术语数据的上游。新术语先进入仓库（随时添加，每周一批量导入一批）。
-2. **Muse 空间「金融术语库」**（slug `jin-rong-shu-yu-ku`）——
+2. **「金融术语库」空间版**（slug `jin-rong-shu-yu-ku`）——
    日常在手机/桌面上实际使用的那一份，界面改进通常先在这里发生。
 
 同步方向是双向但分工明确：

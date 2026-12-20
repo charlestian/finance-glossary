@@ -4,9 +4,9 @@
 
 ## 在线访问
 
-👉 **https://charlestian.github.io/finance-glossary/**（GitHub Pages）
+👉 **https://charlestian.github.io/finance-glossary
 
-备用地址：https://finance-glossary-dbr.pages.dev/（Cloudflare Pages，中国大陆一般不开代理也能打开）
+备用地址：https://finance-glossary-dbr.pages.dev
 
 ## 分组与术语数
 

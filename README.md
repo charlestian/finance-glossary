@@ -4,7 +4,7 @@
 
 ## 在线访问
 
-👉 **https://charlestian.github.io/finance-glossary
+👉 **https://charlestian.github.io/finance-glossary**
 
 备用地址：https://finance-glossary-dbr.pages.dev
 
